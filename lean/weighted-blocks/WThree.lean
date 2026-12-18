@@ -1,4 +1,4 @@
-import WPivot
+import WFixed
 noncomputable section
 namespace Corner
 open Module Matrix
@@ -43,7 +43,7 @@ theorem three_obstruction {P : Matrix I Five K} {Q : Matrix Five I K} {D E F : F
   rw [← hc,← h] at hw
   have he : shearL y * P * Matrix.diagonal (fun i => E i + F i) * (Q * shearR z) = 1 := by
     rw [← Matrix.diagonal_add,Matrix.mul_add,Matrix.add_mul,hv,hw,add_sub_cancel]
-  exact pivot_impossible he hu hv
+  exact fixed_cost he hu hv
 
 end Corner
 end

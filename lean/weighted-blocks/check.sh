@@ -25,9 +25,22 @@ check() {
     exit 1
   fi
 }
+mode="${1:-all}"
+case "$mode" in
+  triple|main|all) ;;
+  *) echo "usage: check.sh [triple|main|all]" >&2; exit 2 ;;
+esac
+for name in WBase WFlag WCollision WSeparate WFixed WThree; do
+  check "$here" "$name"
+done
+if [[ "$mode" == triple ]]; then exit 0; fi
 check "$here/.." TangentKernel
-for name in WBase WClosed WShort WWedge WLinear WRows WSpace WBound WSecant WGrid WReduce WCore WSparse WHit WSeven WTable WSix WChange WUpper WResult WAlgebra WTransport WNormalize WPointed WLimit WCyclic WInvertible WLine WSmall WColumn WLow WBini WFlag WDefect WRestrict WActive WSingular WPivot WThree WCut WExact WCosts WLocate
-do
+for name in WClosed WShort WWedge WLinear WRows WSpace WBound WSecant WGrid WReduce WCore WSparse WHit WSeven WTable WSix WChange WUpper WResult WAlgebra WTransport WNormalize WPointed WLimit WCyclic WInvertible WLine WSmall WColumn WLow WBini WCut WExact WCosts WLocate; do
+  check "$here" "$name"
+done
+if [[ "$mode" == main ]]; then exit 0; fi
+# Retain the original case split as a second proof of the obstruction.
+for name in WDefect WRestrict WActive WSingular WPivot; do
   check "$here" "$name"
 done
 for file in "$here"/*.lean; do

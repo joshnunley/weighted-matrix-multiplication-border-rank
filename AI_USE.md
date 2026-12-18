@@ -1,7 +1,7 @@
 # Contributions and use of AI
 
 **Rank and border rank of weighted two-by-two matrix multiplication over every field**  
-Research preprint by Joshua Nunley, version 0.1.0
+Research preprint by Joshua Nunley, version 0.2.0
 
 Joshua Nunley directed the research program, selected priorities, requested formal verification and authorized release under his name. The mathematical and editorial work involved extensive use of OpenAI Codex. The AI contribution extended to the substance of the research.
 
@@ -19,8 +19,16 @@ Lean proves the classification, the exact and geometric border ranks for all non
 
 Lean checks formal statements relative to definitions and dependencies. Readers should compare those definitions with the intended mathematical question. Automation cannot certify novelty, bibliographic completeness or the absence of modeling mistakes. Please report corrections against a specific version and identify the relevant theorem or passage.
 
+## Changes and review for v0.2.0
+
+OpenAI Codex developed and formalized the saturation and cost lemmas, rewrote the exact obstruction, simplified the weight calculation and singular projections, drafted the guide and revised the scripts.
+
+A fresh-context Codex reviewer examined the commutator argument, zero coefficients, larger-block deduction, singular projection and the coverage of the formal theorems. It reconstructed the grid pivots and separately computed augmented rank 192 over the binary field and for all 256 nonzero weightings over the ternary field. The review clarified the normalized corner and the action of linear maps on individual factors. It did not compile Lean or verify external references.
+
+The [verification notes](VERIFY.md) and [clean Lean replay](evidence/lean.log) document testing separately. The AI review did not establish priority or replace independent human review.
+
 ## Review record for v0.1.0
 
 A fresh-context Codex reviewer examined the closure convention, case split and augmented matrix, including a separate symbolic reconstruction of the pivots and cofactors. This prompted clarifications of the positive dimensions in the general bound, the shared scalar in the readout construction, and the normal form required before perturbing a nilpotent corner. The review did not establish priority.
 
-The release preparation included a clean compilation of 44 local Lean modules, with 90 printed axiom reports. See [the replay log](evidence/lean.log). This compilation was a separate step from the AI review.
+The release preparation included a clean compilation of 44 local Lean modules, with 90 printed axiom reports. See [the replay log](https://github.com/joshnunley/weighted-matrix-multiplication-border-rank/blob/v0.1.0/evidence/lean.log). This compilation was a separate step from the AI review.

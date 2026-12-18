@@ -12,7 +12,9 @@ meta = json.loads((root.parent / "metadata/results.json").read_text())
 title = meta["title"]
 source = (root / "paper.md").read_text().strip()
 assert source.startswith("# " + title)
-source = source.replace("**Joshua Nunley** · Research preprint · 18 December 2026 · v0.1.0\n", "", 1)
+byline = "**Joshua Nunley** · Research preprint · 18 December 2026 · v0.2.0"
+assert source.splitlines()[2] == byline
+source = source.replace(byline + "\n", "", 1)
 def tex(text):
     return subprocess.check_output(
         ["pandoc", "-f", "markdown+tex_math_dollars-smart-implicit_figures",
@@ -21,8 +23,8 @@ def tex(text):
 def typeset(md):
     blocks = []
     for para in md.strip().split("\n\n"):
-        if para.startswith("## Verification and scope"):
-            blocks.append(r"\clearpage" + tex(para))
+        if para.startswith(('The nilpotent case', '## 2.', '### A hand', '## 3.', '## 4.', '## Verification')):
+            blocks.append(r"\clearpage{}" + tex(para))
         elif para.startswith("| "):
             rows = [row.strip().strip('|').split(" | ") for row in para.splitlines()]
             n = len(rows[0])
@@ -73,7 +75,7 @@ preamble = r"""\documentclass[11pt,letterpaper]{article}
 \begin{document}
 {\raggedright\sffamily\bfseries\fontsize{25}{28}\selectfont\color{ink} TITLEHERE\par}
 \vspace{3pt}
-{\large Joshua Nunley}\quad{\small\color{accent}\sffamily 18 December 2026\quad / \quad v0.1.0}
+{\large Joshua Nunley}\quad{\small\color{accent}\sffamily 18 December 2026\quad / \quad v0.2.0}
 \par\vspace{4pt}\hrule height .55pt\vspace{4pt}
 """
 with TemporaryDirectory() as out:

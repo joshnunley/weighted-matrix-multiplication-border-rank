@@ -7,7 +7,7 @@ title: Rank and border rank of weighted two-by-two matrix multiplication over ev
 authors:
 - family-names: Nunley
   given-names: Joshua
-version: 0.1.0
+version: 0.2.0
 date-released: '2026-12-18'
 repository-code: https://github.com/joshnunley/weighted-matrix-multiplication-border-rank
 keywords:
@@ -27,6 +27,6 @@ preferred-citation:
   - family-names: Nunley
     given-names: Joshua
   year: 2026
-  version: 0.1.0
+  version: 0.2.0
   notes: Research preprint with substantial AI assistance. See AI_USE.md.
-  url: https://github.com/joshnunley/weighted-matrix-multiplication-border-rank/blob/v0.1.0/paper/paper.pdf
+  url: https://github.com/joshnunley/weighted-matrix-multiplication-border-rank/blob/v0.2.0/paper/paper.pdf

@@ -1,7 +1,7 @@
 {
   "title": "Rank and border rank of weighted two-by-two matrix multiplication over every field",
   "author": "Joshua Nunley",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "date": "2026-12-18",
   "field": "Tensor rank / Algebraic complexity",
   "short_title": "Weighted matrix multiplication over every field",
@@ -45,7 +45,7 @@
   "paper": "paper/paper.pdf",
   "text": "paper/paper.md",
   "ai_disclosure": "AI_USE.md",
-  "status": "Preprint. Substantial AI contribution. No human peer review claimed.",
+  "status": "Research preprint. Substantial AI contribution and fresh-context AI review. Independent human review outstanding.",
   "formal_entries": [
     {
       "file": "lean/weighted-blocks/WLocate.lean",
@@ -66,8 +66,29 @@
         "Corner.rank192",
         "Corner.lower"
       ]
+    },
+    {
+      "file": "lean/weighted-blocks/WCollision.lean",
+      "theorems": [
+        "Corner.saturated"
+      ]
+    },
+    {
+      "file": "lean/weighted-blocks/WSeparate.lean",
+      "theorems": [
+        "Corner.saturation_cost"
+      ]
+    },
+    {
+      "file": "lean/weighted-blocks/WThree.lean",
+      "theorems": [
+        "Corner.three_obstruction"
+      ]
     }
   ],
   "lean_version": "4.33.1",
-  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474"
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "guide": "paper/guide.md",
+  "release": "https://github.com/joshnunley/weighted-matrix-multiplication-border-rank/releases/tag/v0.2.0",
+  "pdf_download": "https://github.com/joshnunley/weighted-matrix-multiplication-border-rank/releases/download/v0.2.0/weighted-matrix-multiplication-border-rank.pdf"
 }

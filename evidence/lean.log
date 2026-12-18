@@ -1,11 +1,30 @@
 Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
 
+Checking WBase
+'Corner.RankLE.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WFlag
+'Corner.flag_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WCollision
+'Corner.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WSeparate
+'Corner.separate_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.saturation_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WFixed
+'Corner.fixed_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WThree
+'Corner.shear_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.three_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
 Checking TangentKernel
 'TangentKernel.augmented' depends on axioms: [propext, Classical.choice, Quot.sound]
 'TangentKernel.six' depends on axioms: [propext, Classical.choice, Quot.sound]
-
-Checking WBase
-'Corner.RankLE.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
 
 Checking WClosed
 'Corner.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -130,34 +149,6 @@ Checking WBini
 'Corner.bini_product' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Corner.zero_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-Checking WFlag
-'Corner.flag_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Corner.flag_support' depends on axioms: [propext, Quot.sound]
-
-Checking WDefect
-'Corner.defect_one' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Corner.defect_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
-
-Checking WRestrict
-'Corner.defect_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Corner.row_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
-
-Checking WActive
-'Corner.active_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
-
-Checking WSingular
-'Corner.repair_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Corner.repaired_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Corner.singular_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
-
-Checking WPivot
-'Corner.drop_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Corner.pivot_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
-
-Checking WThree
-'Corner.shear_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Corner.three_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
-
 Checking WCut
 'Corner.off_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Corner.rep_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -177,3 +168,24 @@ Checking WLocate
 'Corner.pull_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Corner.permuted_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Corner.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WDefect
+'Corner.defect_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.defect_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.flag_support' depends on axioms: [propext, Quot.sound]
+
+Checking WRestrict
+'Corner.defect_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.row_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WActive
+'Corner.active_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WSingular
+'Corner.repair_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.repaired_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.singular_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WPivot
+'Corner.drop_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.pivot_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,8 +1,8 @@
 # Rank and border rank of weighted two-by-two matrix multiplication over every field
 
-**Joshua Nunley** · Research preprint · 18 December 2026 · v0.1.0
+**Joshua Nunley** · Research preprint · 18 December 2026 · v0.2.0
 
-[Paper (PDF)](paper/paper.pdf) · [Readable text](paper/paper.md) · [Verification](VERIFY.md) · [Machine-readable results](metadata/results.json) · [Citation](CITATION.cff)
+[Paper (PDF)](paper/paper.pdf) · [Readable text](paper/paper.md) · [Proof guide](paper/guide.md) · [Verification](VERIFY.md) · [Machine-readable results](metadata/results.json) · [Citation](CITATION.cff)
 
 **All eight coefficients can vary independently and remain nonzero.** Every such two-by-two multiplication tensor has exact rank 7 and geometric border rank 7 over every field. The paper also classifies a larger family where three blocks are invertible and the fourth is arbitrary.
 
@@ -29,6 +29,10 @@ Lean proves the classification, the exact and geometric border ranks for all non
 * [`Corner.weighted_exact`, `Corner.support_seven`](lean/weighted-blocks/WResult.lean)
 * [`Corner.rank192`, `Corner.lower`](lean/weighted-blocks/WSeven.lean)
 
-For the closure convention read [WBase.lean](lean/weighted-blocks/WBase.lean). The test is transposed in Lean. The kernel calculation avoids a symbolic determinant expansion. The fixed-pivot proof in Section 5 avoids generic parameters in the exact obstruction.
+For the closure convention read [WBase.lean](lean/weighted-blocks/WBase.lean). The test is transposed in Lean. The kernel calculation avoids a symbolic determinant expansion. Section 4 now counts the products that must carry a fixed subspace. The same test applies to three slices of any size. Run `bash scripts/verify.sh triple` for just the corrected slices, or see the [guide](paper/guide.md) for a worked example.
 
-[Rebuild instructions](VERIFY.md) cover dependencies, commands and the [recorded Lean run](evidence/lean.log). Cite the [versioned preprint](https://github.com/joshnunley/weighted-matrix-multiplication-border-rank/blob/v0.1.0/paper/paper.pdf) and give the tag or commit when referring to proof code. The repository is a public research draft. No priority claim is implied.
+* [`Corner.saturated`](lean/weighted-blocks/WCollision.lean) forces termwise equations at equality.
+* [`Corner.saturation_cost`](lean/weighted-blocks/WSeparate.lean) separates the two groups of products.
+* [`Corner.three_obstruction`](lean/weighted-blocks/WThree.lean) excludes five for every correction over every field.
+
+[Rebuild instructions](VERIFY.md) cover dependencies, commands and the [recorded Lean run](evidence/lean.log). Cite the [versioned preprint](https://github.com/joshnunley/weighted-matrix-multiplication-border-rank/blob/v0.2.0/paper/paper.pdf) and give the tag or commit when referring to proof code. No priority claim is implied.
