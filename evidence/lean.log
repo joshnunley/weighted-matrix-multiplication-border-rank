@@ -1,0 +1,179 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+Checking TangentKernel
+'TangentKernel.augmented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TangentKernel.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WBase
+'Corner.RankLE.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WClosed
+'Corner.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.BorderLE.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WShort
+'Corner.RankLE.shortest' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WWedge
+'Corner.wedge_kills' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.wedge_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WLinear
+'Corner.wedge_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.wedge_sum'' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WRows
+'Corner.Rep.linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.Rep.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WSpace
+'Corner.space_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.Rep.regular_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WBound
+'Corner.exact_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WSecant
+'Corner.test_hom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.secant' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WGrid
+'Corner.weight_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WReduce
+'Corner.second_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.reduce_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.reduce_measure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.first_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WCore
+'Corner.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WSparse
+'Corner.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WHit
+'Corner.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WSeven
+'Corner.rank192' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WTable
+'Corner.weighted_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.RankLE.add_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.GeomLE.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WSix
+'Corner.six_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WChange
+'Corner.RankLE.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WUpper
+'Corner.gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WResult
+'Corner.weighted_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.support_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WAlgebra
+'Corner.BorderLE.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.BorderLE.mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.mix_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WTransport
+'Corner.move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WNormalize
+'Corner.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WPointed
+'Corner.zero_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.seven_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WLimit
+'Corner.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.corner_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.quadratic_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WCyclic
+'Corner.normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.tri' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WInvertible
+'Corner.tri_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.invertible_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WLine
+'Corner.off_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.line_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.off_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WSmall
+'Corner.small_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WColumn
+'Corner.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WLow
+'Corner.zero_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.line_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WBini
+'Corner.bini_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.zero_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WFlag
+'Corner.flag_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.flag_support' depends on axioms: [propext, Quot.sound]
+
+Checking WDefect
+'Corner.defect_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.defect_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WRestrict
+'Corner.defect_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.row_constraint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WActive
+'Corner.active_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WSingular
+'Corner.repair_comm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.repaired_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.singular_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WPivot
+'Corner.drop_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.pivot_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WThree
+'Corner.shear_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.three_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WCut
+'Corner.off_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.rep_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.general_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WExact
+'Corner.eliminate_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.off_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WCosts
+'Corner.costs_nil' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.costs_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.corner_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.block_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WLocate
+'Corner.pull_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.permuted_costs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corner.classify' depends on axioms: [propext, Classical.choice, Quot.sound]

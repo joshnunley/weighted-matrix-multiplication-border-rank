@@ -1,0 +1,73 @@
+{
+  "title": "Rank and border rank of weighted two-by-two matrix multiplication over every field",
+  "author": "Joshua Nunley",
+  "version": "0.1.0",
+  "date": "2026-12-18",
+  "field": "Tensor rank / Algebraic complexity",
+  "short_title": "Weighted matrix multiplication over every field",
+  "summary": "Rank and geometric border rank for weighted 2-by-2 matrix multiplication and a four-block generalization over all fields, including characteristic three. Lean 4 proofs.",
+  "problem": "The general problem has four outputs $u_i^\\top M_{ij}v_j$ with two-dimensional vectors. Move the exceptional block to position $(1,1)$. Compute the normalized corner $X=M_{00}M_{10}^{-1}M_{11}M_{01}^{-1}$.",
+  "scope": "Lean proves the classification, the exact and geometric border ranks for all nonzero weightings, and both support minima. The formal closure is defined by polynomial vanishing over the algebraic closure.",
+  "keywords": [
+    "matrix-multiplication",
+    "tensor-rank",
+    "border-rank",
+    "algebraic-complexity",
+    "algebraic-geometry",
+    "finite-fields",
+    "lean4",
+    "mathlib"
+  ],
+  "results": {
+    "normalization": "M00 M10^-1 M11 M01^-1 after moving the exceptional block to 11",
+    "columns": [
+      "rank",
+      "geometric_border_rank"
+    ],
+    "invertible": [
+      7,
+      7
+    ],
+    "rank_one_nonzero_trace": [
+      6,
+      6
+    ],
+    "rank_one_zero_trace": [
+      7,
+      6
+    ],
+    "zero": [
+      6,
+      5
+    ]
+  },
+  "repository": "https://github.com/joshnunley/weighted-matrix-multiplication-border-rank",
+  "paper": "paper/paper.pdf",
+  "text": "paper/paper.md",
+  "ai_disclosure": "AI_USE.md",
+  "status": "Preprint. Substantial AI contribution. No human peer review claimed.",
+  "formal_entries": [
+    {
+      "file": "lean/weighted-blocks/WLocate.lean",
+      "theorems": [
+        "Corner.classify"
+      ]
+    },
+    {
+      "file": "lean/weighted-blocks/WResult.lean",
+      "theorems": [
+        "Corner.weighted_exact",
+        "Corner.support_seven"
+      ]
+    },
+    {
+      "file": "lean/weighted-blocks/WSeven.lean",
+      "theorems": [
+        "Corner.rank192",
+        "Corner.lower"
+      ]
+    }
+  ],
+  "lean_version": "4.33.1",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474"
+}
